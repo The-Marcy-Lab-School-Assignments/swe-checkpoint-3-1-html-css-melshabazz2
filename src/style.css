@@ -23,22 +23,66 @@ body {
 }
 
 main {
+  justify-content: space-between;
   color: white;
-  display: flex;
-  width: 300px;
-  max-width: 600px;
+  text-align: center;
 
 }
 
 header {
-  display: inline-flex;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px;
 }
 
 .bio {
-  display: inline-flex;
+  display: flex;
+  flex-direction: column;
 }
 
 .ada img {
   border-radius: 200px;
   width: 200px;
+}
+
+body header figure img {
+  width: 100px;
+}
+
+.post-followers-folliwng {
+  display: flex;
+}
+
+.profile-bio {
+  display: flex;
+  /* flex-direction: column; */
+}
+
+nav>a {
+  color: white;
+  text-decoration: none;
+
+}
+
+nav:a :hover {
+  text-decoration: underline;
+}
+
+.grid-container {
+  display: grid;
+  width: ;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
 }
