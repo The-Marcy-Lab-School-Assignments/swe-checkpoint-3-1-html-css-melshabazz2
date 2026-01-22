@@ -17,3 +17,28 @@ img {
 }
 
 /* Add your styles below */
+
+body {
+  background-color: black;
+}
+
+main {
+  color: white;
+  display: flex;
+  width: 300px;
+  max-width: 600px;
+
+}
+
+header {
+  display: inline-flex;
+}
+
+.bio {
+  display: inline-flex;
+}
+
+.ada img {
+  border-radius: 200px;
+  width: 200px;
+}
