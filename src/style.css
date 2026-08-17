@@ -16,22 +16,27 @@ img {
   width: 100%;
 }
 
-/* Add your styles below */
+:root {
+  --color-background: black;
+  --color-text: #f5f5f5;
+  --font-family: Arial, sans-serif;
+}
+
 
 body {
-  background-color: black;
+  background-color: var(--color-background);
+  font-family: var(--font-family);
 }
 
 main {
-  justify-content: space-between;
-  color: white;
+  color: var(--color-text);
   text-align: center;
-
 }
 
 header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 15px;
   padding: 10px;
 }
@@ -52,26 +57,37 @@ body header figure img {
 
 .post-followers-folliwng {
   display: flex;
+  gap: 1.5rem;
+  justify-content: center;
 }
 
 .profile-bio {
   display: flex;
-  /* flex-direction: column; */
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .profile-bio {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
 }
 
 nav>a {
-  color: white;
+  color: var(--color-text);
   text-decoration: none;
-
 }
 
-nav:a :hover {
+nav>a:hover {
   text-decoration: underline;
 }
 
 .grid-container {
   display: grid;
-  width: ;
+  grid-template-columns: 1fr;
   gap: 20px;
 }
 
@@ -81,7 +97,7 @@ nav:a :hover {
   }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 992px) {
   .grid-container {
     grid-template-columns: 1fr 1fr 1fr;
   }
